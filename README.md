@@ -1,16 +1,20 @@
-Real-Time Weather App
+# Real-Time Weather App
 
-A weather application for Android built with Kotlin and Jetpack Compose. It provides current weather conditions and forecasts for searched cities.
+A weather application for Android built with **Kotlin** and **Jetpack Compose**. It provides current weather conditions and forecasts for searched cities.
 
-Features
+## Features
 
-The app displays current weather information, hourly forecasts and a 3-day weather forecast. Users can search for cities and access their recent search history.
+- Current weather information
+- Hourly forecasts and a 3-day weather forecast
+- City search with recent search history
+- Temperature display in Celsius or Fahrenheit
+- Customizable background images
+- Additional weather details, including humidity, wind speed and UV index
 
-Temperature can be displayed in Celsius or Fahrenheit. The interface also includes customizable background images and additional weather details such as humidity, wind speed and UV index.
+## Screenshots
 
+### Current Weather
 
-
-Current Weather
 <p align="center">
   <img src="screenshot/21.png" width="220" />
   <img src="screenshot/27.png" width="220" />
@@ -21,37 +25,47 @@ Current Weather
   <img src="screenshot/28.png" width="220" />
   <img src="screenshot/29.png" width="220" />
 </p>
-Hourly and Daily Forecast
+
+### Hourly and Daily Forecast
+
 <p align="center">
   <img src="screenshot/23.png" width="220" />
   <img src="screenshot/24.png" width="220" />
   <img src="screenshot/25.png" width="220" />
 </p>
 
-Recent city search
+### Recent City Search
+
 <p align="center">
   <img src="screenshot/30.png" width="220" />
 </p>
 
-Technologies
+## Technologies
 
-The application is developed using Kotlin and Jetpack Compose with Material 3 for the user interface. Retrofit and Gson handle communication with the WeatherAPI.com service.
-ViewModel and LiveData are used for managing application data, Coil handles image loading, and DataStore Preferences stores recent city searches.
+- **Kotlin** – programming language
+- **Jetpack Compose** and **Material 3** – user interface
+- **Retrofit** and **Gson** – API communication
+- **ViewModel** and **LiveData** – application data management
+- **Coil** – image loading
+- **DataStore Preferences** – storing recent city searches
 
-Setup
+## Setup
 
-To run the application, clone the repository and open the project in IntelliJ IDEA or Android Studio.
+1. Clone the repository.
+2. Open the project in IntelliJ IDEA or Android Studio.
+3. Obtain an API key from [WeatherAPI.com](https://www.weatherapi.com/).
+4. Add the following line to the root `local.properties` file:
 
-An API key from WeatherAPI.com is required. Add it to the root local.properties file:
+   ```properties
+   WEATHER_API_KEY=your_api_key
+   ```
 
-WEATHER_API_KEY = your_api_key
+5. Synchronize Gradle and run the application on an Android device or emulator.
 
-After synchronizing Gradle, the application can be built and run on an Android device or emulator.
+## Requirements
 
-Requirements
+- Android SDK 31 or higher
 
-Android SDK 31 or higher.
-
-License
+## License
 
 This project was created for educational purposes.
