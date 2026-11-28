@@ -1,0 +1,14 @@
+# Local API keys and configuration
+local.properties
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+.kotlin/
+
+# Build files
+build/
+app/build/
